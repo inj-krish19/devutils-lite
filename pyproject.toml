@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devutils-lite"
+version = "0.1.0"
+description = "Lightweight developer utilities"
+authors = [
+  { name="KRISH", email="kglivee19@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/inj-krish19/devutils-lite"
+
+[tool.setuptools.packages.find]
+where = ["src"]
